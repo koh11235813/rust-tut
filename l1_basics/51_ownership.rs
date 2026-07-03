@@ -3,7 +3,7 @@
 // 所有権は関数に譲渡することも出来ます。
 
 // 引数としてベクタを受け取り、合計値を返す関数です。
-fn sum(v: ???) -> i32 {
+fn sum(v: Vec<i32>) -> i32 {
     let mut res = 0;
     for x in v {
         res += x;
@@ -15,7 +15,7 @@ fn sum(v: ???) -> i32 {
 fn push_world(mut string: String) -> String {
     string.push_str("world");
     // 呼び出し元に引数の所有権をそのまま返すことも出来ます。
-    ???
+    string
 }
 
 fn main() {
@@ -33,7 +33,7 @@ fn main() {
     let mut hello = String::with_capacity(13); // 文字列 "Hello, world!" の長さ分容量を確保する。
     hello.push_str("Hello, ");
     let hello_ptr = hello.as_ptr(); // 生ポインタをコピーする。
-    // hello 変数を関数に譲渡し、戻ってきた値を新たな変数に代入します。
+                                    // hello 変数を関数に譲渡し、戻ってきた値を新たな変数に代入します。
     let hello_world = push_world(hello);
     // 以降、変数 hello は所有権が剥奪され使えなくなります。
 

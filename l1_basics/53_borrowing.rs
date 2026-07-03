@@ -45,7 +45,11 @@
 // ライフタイムは省略できないこともあります。
 // 以下の関数では、引数 x, y と返り値が全て同じライフタイムであることを明示しています。
 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
-    if x.len() > y.len() { x } else { y }
+    if x.len() > y.len() {
+        x
+    } else {
+        y
+    }
 }
 
 // 以下はコンパイルが通らない関数定義です。
@@ -66,7 +70,11 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 #[allow(dead_code)]
 // より冗長になりますが、この定義でもコンパイルが通ります。
 fn _longest<'a: 'b, 'b: 'a>(x: &'a str, y: &'b str) -> &'a str {
-    if x.len() > y.len() { x } else { y }
+    if x.len() > y.len() {
+        x
+    } else {
+        y
+    }
 }
 // 'a: 'b は 'a のライフタイムが 'b と同じがより長生きすることを表す制約です。
 // 'b: 'a も指定しているので、実質 'a と 'b のライフタイムが同じことを意味します。
@@ -75,8 +83,9 @@ fn main() {
     // ある行を移動させてコンパイルが通るようにしてください。
     let string1 = String::from("long string is long");
     let result;
+    let string2 = String::from("xyz");
+
     {
-        let string2 = String::from("xyz");
         result = longest(&string1, &string2);
     }
     println!("The longest string is '{result}'.");

@@ -3,7 +3,7 @@
 fn main() {
     // 文字型 char はUnicode文字を表します。
     // Unicodeは国際的な文字コードの標準規格です。
-    const PROFESSOR: char = ???; // 文字はシングルクオートで定義します。
+    const PROFESSOR: char = 'X'; // 文字はシングルクオートで定義します。
     println!("Lowercased {PROFESSOR}: {}", PROFESSOR.to_ascii_lowercase());
 
     let crab = '🦀';
@@ -12,11 +12,11 @@ fn main() {
 
     // 文字列スライス型 &str はUTF-8の文字列を表します。
     // UTF-8は国際的な文字コード方式で、Unicodeの代表的な実装です。
-    const GREETING: &str = ???; // 文字列はダブルクオートで定義します。
+    const GREETING: &str = "Helloworld"; // 文字列はダブルクオートで定義します。
     let (left, right) = GREETING.split_at(5); // 5文字目で左と右に分割
     println!("{left}, {right}!");
 
-    let crab = ???; // 文字ではなく文字列として定義してください。
+    let crab = "🦀"; // 文字ではなく文字列として定義してください。
     println!("The length of {crab} is {}.", crab.len());
 }
 

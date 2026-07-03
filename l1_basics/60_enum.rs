@@ -27,7 +27,7 @@ impl Role {
             Role::Thief => println!("What wallet? Not me."),
             Role::Bard => println!("Anyway, here's Wonderwall..."),
             // 戦士のときは SMASH! と表示してください。
-            Role::Warrior => println!("???"),
+            Role::Warrior => println!("SMASH!"),
         }
     }
 }

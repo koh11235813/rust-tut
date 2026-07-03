@@ -4,7 +4,7 @@ fn main() {
     let ops = ['-', '+', '.']; // この行は変えないでください。
 
     // output = 9 と表示されるよう入力値を決めてください。
-    let input = ???;
+    let input = 5;
     println!("output = {}", interpret(&ops, input));
 }
 

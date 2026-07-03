@@ -16,9 +16,9 @@ fn sum_power_of_twos(n: u32) -> u32 {
 
     // 2のべき乗を保存する関数です。
     let mut i = 2;
-    while i <= ??? {
+    while i <= n {
         sum += i;
-        i *= ???;
+        i *= 2;
     }
 
     sum

@@ -10,13 +10,13 @@ fn main() {
     animal.push_str("eer"); // 文字列スライスをまとめて追加
     print!("I thought I saw a {animal} over there but looking closer ");
     animal.pop(); // 後ろの文字を削除
-    let animal = animal.replace("ee", ???); // 文字列を置き換えて実際居た動物にしてください。
+    let animal = animal.replace("ee", "og"); // 文字列を置き換えて実際居た動物にしてください。
     println!("it was just a lazy {animal}. And then suddenly...");
 
     // format!マクロを使うと、println!と文字列内に値を埋め込むことが出来ます。
     let mut pangram = format!("The quick brown ox jumps over the lazy {animal}!");
     let ox_idx = pangram.find("ox").unwrap();
-    pangram.insert(ox_idx, ???); // パングラムになるよう文字を挿入してください。
+    pangram.insert(ox_idx, 'f'); // パングラムになるよう文字を挿入してください。
     if check_pangram(&pangram) {
         println!("{pangram}");
     }

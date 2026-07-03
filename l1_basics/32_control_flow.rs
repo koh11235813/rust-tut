@@ -22,9 +22,9 @@ fn main() {
 fn role_repr(role: u8) -> &'static str {
     match role {
         0 => "Wizard",
-        ??? => "Thief",
-        ??? => "Bard",
-        ??? => "Warrior",
+        1 => "Thief",
+        2 => "Bard",
+        3 => "Warrior",
         unk_role => panic!("Unknown role: {unk_role}"), // プログラムを強制終了する
     }
 }

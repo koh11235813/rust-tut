@@ -16,8 +16,8 @@ fn is_odd(n: u8) -> bool {
     // return 文を用いて return n % 2 == 1; と書いて値を返すことも出来ます。
 }
 
-fn square(n: u8) -> ??? {
-    ???
+fn square(n: u8) -> u8 {
+    n * n
 }
 
 // Rustは波括弧 {} で囲まれたブロック区間全体で式を返す仕様になっています。

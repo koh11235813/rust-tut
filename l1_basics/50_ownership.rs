@@ -10,7 +10,7 @@ fn main() {
     let x = 42i32;
     // 基本データ型のうち、整数のような単一型はデータの大きさが固定です。
     assert_eq!(std::mem::size_of_val(&x), 4); // 32ビット = 4バイト (∵ 8ビット = 1バイト)
-    // そのため、コンピュータは単純に且つ低コストでビット列を複製できます。
+                                              // そのため、コンピュータは単純に且つ低コストでビット列を複製できます。
     let x_copied = x;
     println!("x = {x}, x_copied = {x_copied}");
 
@@ -20,12 +20,12 @@ fn main() {
     assert_eq!(std::mem::size_of_val(&v), 24);
     // しかし、実際のデータはヒープ領域に保存されています。
     assert_eq!(std::mem::size_of_val(&v[0]) * v.len(), 4 * 100); // i32整数が100個
-    // そのため、スタック領域内だけでデータの複製が完結しません。
-    // 代わりに、所有権をムーブ（移動）できます。
+                                                                 // そのため、スタック領域内だけでデータの複製が完結しません。
+                                                                 // 代わりに、所有権をムーブ（移動）できます。
     let v_moved = v;
     // ここで重要なのは、所有権が失われた変数 v が使えなくなることです。
-    println!("v_moved = {:?}", ???); // 試しに一度 v を渡してみてください。
-    // ベクタ全体はコピーできなくても、要素は整数なのでコピーできます。
+    println!("v_moved = {:?}", v_moved); // 試しに一度 v を渡してみてください。
+                                         // ベクタ全体はコピーできなくても、要素は整数なのでコピーできます。
     let v_copied_3 = v_moved[3];
     println!("v_moved[3] = {}, v_copied_3 = {v_copied_3}", v_moved[3]);
 
@@ -49,7 +49,7 @@ fn main() {
     println!("v_moved[3] = {}, v_cloned[3] = {}", v_moved[3], v_cloned[3]);
     // 複製先のデータを変更しても、複製元のデータは変わらないままです。
     let mut v_cloned_mut = v_cloned; // v_cloned から v_cloned_mut へのムーブ
-    v_cloned_mut[3] = ???; // v_moved[3] = 0, v_cloned_mut[3] = 19 と出力されるようにしてください。
+    v_cloned_mut[3] = 19; // v_moved[3] = 0, v_cloned_mut[3] = 19 と出力されるようにしてください。
     println!(
         "v_moved[3] = {}, v_cloned_mut[3] = {}",
         v_moved[3], v_cloned_mut[3]

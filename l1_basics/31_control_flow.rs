@@ -12,13 +12,13 @@ fn main() {
 fn role_repr(role: u8) -> &'static str {
     if role == 0 {
         "Wizard"
-    } else if role == ??? {
+    } else if role == 1 {
         "Thief"
-    } else if role == ??? {
+    } else if role == 2 {
         "Bard"
-    } else if role == ??? {
+    } else if role == 3 {
         "Warrior"
-    } ??? {
+    } else {
         panic!("Unknown role: {role}") // プログラムを強制終了する
     }
 }

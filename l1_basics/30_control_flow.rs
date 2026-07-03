@@ -18,7 +18,7 @@ fn main() {
 
 fn deep_thinking(x: u8) {
     // 条件式を直してください
-    if x == ??? {
+    if x == 42 {
         println!("The answer to the ultimate question of life, universe, and everything.");
     } else {
         println!("Just a random number.");

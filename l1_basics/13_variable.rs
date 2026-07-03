@@ -3,10 +3,10 @@ fn main() {
     println!("x = {x}");
 
     // 同じ変数名で再び宣言することもできます。
-    let ??? = -1;
+    let x = -1;
     println!("shadowed x = {x}"); // shadowed x = -1 と出力されるようにしてください。
 
-    let ??? = "king";
+    let x = "king";
     println!("shadowed x = {x}"); // shadowed x = king と出力されるようにしてください。
 }
 

@@ -22,7 +22,7 @@ fn sum_numbers(n: u32) -> u32 {
 
     for i in 1..=n {
         // sum += 式; は sum = sum + 式; という意味です。
-        sum += ???;
+        sum += i;
     }
 
     sum

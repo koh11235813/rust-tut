@@ -59,7 +59,7 @@ fn main() {
     }
 
     // The warrior is equipped with: Mace と表示されるようにしてください。
-    let warrior = Role::Warrior(???);
+    let warrior = Role::Warrior(Weapon::Mace);
     // if let は else ブランチでも同じ型の値を返すことで式としても使えます。
     let weapon = if let Role::Warrior(warrior_weapon) = warrior {
         warrior_weapon

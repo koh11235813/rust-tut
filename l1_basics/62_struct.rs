@@ -59,11 +59,11 @@ impl Character {
             Role::Warrior => ("SMASH!", 55),
         };
         println!("{} steps forward: {message}", self.name);
-        other.health -= ???;
+        other.health -= damage;
     }
 
     // 体力を回復します。
-    fn heal(&??? self, amount: i32) {
+    fn heal(&mut self, amount: i32) {
         self.health += amount;
     }
 }
@@ -91,7 +91,7 @@ fn main() {
     println!();
 
     // 最後の足掻きで 1 HP だけ残るよう回復してください。
-    wanda.heal(???);
+    wanda.heal(6);
 
     wanda.attack(&mut thanos);
     thanos.attack(&mut wanda);

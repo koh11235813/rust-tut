@@ -7,5 +7,5 @@ fn main() {
     let x = "world";
     // println! は文字列を出力するマクロ関数です。
     // 試しに、{} の中に x と書いて実行してみてください。
-    println!("Hello {???}!");
+    println!("Hello {x}!");
 }
