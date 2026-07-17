@@ -9,3 +9,9 @@ iced.rsというGUIフレームワークを用います。
 ```sh
 WAYLAND_DISPLAY= cargo run
 ```
+
+for mac
+
+```sh
+cargo run
+```
