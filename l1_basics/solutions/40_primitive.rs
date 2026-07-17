@@ -8,11 +8,11 @@ fn main() {
     // ブール値は否定演算子 ! で真偽を反転できます。
     // 57が素数であるかはどうでもいいので、とりあえずグロタンディークは正しかったんだということにしてください。
     if !IS_57_PRIME {
-        println!("Grothendieck was right no matter what peopel say.");
+        println!("Grothendieck was right no matter what people say.");
     }
 
     // 数値型は整数型と浮動小数点型の2つあります。
-    // どちらも数字の後ろに型の名前をくっつけることでどの型を明示できます。
+    // どちらも数字の後ろに型の名前をくっつけることで型を明示できます。
     // 整数型はビット幅の長さによって表現できる数の範囲が変わります。
     // integer の i で始まる i8, i16, i32, i64, i128, isize は符号付きの整数を表します。
     println!("{} = {}", i8::MIN, -2i16.pow(7)); // pow はべき乗を計算する関数です。
